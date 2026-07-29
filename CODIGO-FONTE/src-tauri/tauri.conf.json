@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "DMH Dev Manager",
+  "version": "0.1.0",
+  "identifier": "de.dmh.devmanager",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1430",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "DMH Dev Manager",
+        "width": 1180,
+        "height": 790,
+        "minWidth": 980,
+        "minHeight": 680,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "category": "DeveloperTool",
+    "icon": ["icons/icon.ico"],
+    "publisher": "Diakonissenmutterhaus Aidlingen e.V.",
+    "shortDescription": "Central de publicação dos aplicativos do Mutterhaus",
+    "longDescription": "Painel local para criar versões de teste, promover versões aprovadas e baixar instaladores dos aplicativos do Mutterhaus."
+  }
+}
